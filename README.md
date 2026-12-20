@@ -1,4 +1,4 @@
-<a href="https://rutbot.app/en"><img src="assets/banner.svg" width="100%" alt="Mohamed Nabil, founder of Rutbot: SEO and AI visibility for websites in any language"></a>
+<a href="https://rutbot.app/en"><img src="assets/hero.svg" width="100%" alt="Mohamed Nabil: I help websites show up in Google search, ChatGPT answers, Google AI Overviews, Gemini and Perplexity"></a>
 
 <p align="center">
   <a href="https://rutbot.app/en"><img src="https://img.shields.io/badge/rutbot.app-0f6353?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Rutbot website"></a>
@@ -10,35 +10,71 @@
   <a href="https://www.producthunt.com/products/rutbot"><img src="https://img.shields.io/badge/Product_Hunt-da552f?style=for-the-badge&logo=producthunt&logoColor=white" alt="Rutbot on Product Hunt"></a>
 </p>
 
-### Hi, I'm Mohamed
+I've worked in SEO since 2018 on large, multi-country websites for travel, retail, telecom and media brands, in Arabic and English. Today I'm an SEO Strategist at eDreams ODIGEO in Barcelona, and in the evenings I build [Rutbot](https://rutbot.app/en) (رتبوت), an SEO agent for the age of AI search.
 
-I've worked in SEO since 2018, mostly on large, multi-country websites for travel, retail, telecom and media brands, in Arabic and English. I've lived and worked in Cairo, Dubai and now Barcelona, where I'm an SEO Strategist at eDreams ODIGEO. My work there covers technical SEO and how the brand shows up in Google AI Overviews, ChatGPT, Gemini and Perplexity.
-
-On the side I build [Rutbot](https://rutbot.app/en) (رتبوت), an SEO agent that finds what keeps a website out of Google and AI answers, writes the fix, and checks the page again once it's live. I designed and built it myself; it launched in October 2026 and passed 1,100 sign-ups in its first six weeks.
+<img src="assets/journey.svg" width="100%" alt="Career map: Cairo 2018 to 2022, Dubai 2022 to 2026, Barcelona 2026 to now">
 
 <img src="assets/work.svg" width="100%" alt="Where I've worked: eDreams ODIGEO, RBBi, Bimbly, Sun and Sand Sports (GMG), Orange Egypt, Arabhardware, Travel Yalla and Pro-Branding">
 
-A few results from those roles:
+### Some numbers I'm proud of
 
-- Grew e-commerce sales by 872% and revenue by 691% at Bimbly, leading a marketing team of 7.
-- Took Travel Yalla from 53.5K to 115K monthly visits, with 900+ keywords in Google's top 3 in Egypt, Saudi Arabia and the UAE.
-- Took a brand-new website from zero to about 100 organic users a day.
+<img src="assets/numbers.svg" width="100%" alt="E-commerce sales up 872% at Bimbly; Travel Yalla monthly visits from 53.5K to 115K with 900+ keywords in Google's top 3; Rutbot passed 1,100 sign-ups in its first six weeks">
 
-I also write about technical SEO and AI search on [LinkedIn](https://www.linkedin.com/in/itsmnabil), where about 6,000 people follow along, and I teach it: my last live technical SEO session with Traffic MENA ran three and a half hours with 50+ people.
+### What I'm building
 
-### Rutbot
+People now ask ChatGPT, Gemini and Google AI Overviews before they click a link. [Rutbot](https://rutbot.app/en) checks whether a website shows up in those answers and in Google, writes the fixes, and checks the pages again once they're live. I designed and built it myself; it launched in October 2026.
 
-If you own a website, paste its link and get a [free check](https://rutbot.app/en). If it runs on [Salla](https://apps.salla.sa/en/app/921702536), [Zid](https://apps.zid.sa/en-sa/apps/8599) or WordPress, install Rutbot there and it can publish the fixes you approve.
+<img src="assets/search.svg" width="100%" alt="Example AI answer that names Mohamed Nabil and Rutbot, citing rutbot.app, LinkedIn and GitHub">
 
-If you write code, [rutbot-mcp](https://github.com/follownabil/rutbot-mcp) gives ChatGPT, Claude, Cursor and other agents more than 100 SEO tools.
+- **Own a website?** Paste its link for a [free check](https://rutbot.app/en). On [Salla](https://apps.salla.sa/en/app/921702536), [Zid](https://apps.zid.sa/en-sa/apps/8599) or WordPress, Rutbot can publish the fixes you approve.
+- **Write code?** [rutbot-mcp](https://github.com/follownabil/rutbot-mcp) gives ChatGPT, Claude, Cursor and other agents more than 100 SEO tools.
 
-<img src="assets/demo.svg" width="100%" alt="Example session: an AI agent audits a website with Rutbot, adds nine missing descriptions and rechecks the pages">
+<details>
+<summary><b>Connect Rutbot to your AI agent</b> (click to open)</summary>
+<br>
 
-Try it from Claude Code:
+Claude Code:
 
 ```bash
 claude mcp add --transport http rutbot https://my.rutbot.app/mcp
 ```
+
+Codex:
+
+```bash
+codex mcp add rutbot --url https://my.rutbot.app/mcp
+```
+
+Cursor, Antigravity, VS Code and others: add `https://my.rutbot.app/mcp` as a remote MCP server. In ChatGPT and Claude, add [Rutbot from ChatGPT's apps](https://chatgpt.com/plugins/plugin_asdk_app_6b183c72de9c81918b2a85d1f81f1b1a) or [Claude's directory](https://claude.ai/directory/rutbot-seo).
+
+<img src="assets/demo.svg" width="100%" alt="Example session: an AI agent audits a website with Rutbot, adds nine missing descriptions and rechecks the pages">
+</details>
+
+### Ask me about
+
+<details>
+<summary><b>Technical SEO on big websites</b></summary>
+<br>
+Crawling and indexing on sites with millions of URLs, rendering, canonicals, faceted navigation, hreflang across markets, and turning an audit into tickets engineers will actually ship.
+</details>
+
+<details>
+<summary><b>Showing up in AI answers (GEO)</b></summary>
+<br>
+How ChatGPT, Gemini, Perplexity and Google AI Overviews pick the brands and pages they cite, how to track mentions against citations, and what changes on a page move them.
+</details>
+
+<details>
+<summary><b>SEO for Arabic websites</b></summary>
+<br>
+Keyword research in Arabic dialects, Arabic and English versions of the same site, and Gulf and Egypt markets. Most SEO tools treat Arabic as an afterthought; that gap is why Rutbot exists.
+</details>
+
+<details>
+<summary><b>E-commerce SEO</b></summary>
+<br>
+Product and category pages, internal search and filters, Salla, Zid and WooCommerce stores, and retail sites across the UAE, Saudi Arabia, Qatar and Kuwait.
+</details>
 
 ### What I work with
 
@@ -56,6 +92,6 @@ claude mcp add --transport http rutbot https://my.rutbot.app/mcp
 
 ### Follow along
 
-[YouTube](https://www.youtube.com/@Rutbot-ai) - [Instagram](https://www.instagram.com/rutbot.app) - [TikTok](https://www.tiktok.com/@rutbot.ai) - [Blog](https://rutbot.app/en/blog)
+I write about technical SEO and AI search on [LinkedIn](https://www.linkedin.com/in/itsmnabil), where about 6,000 people follow along, and I teach it too: my last live session with Traffic MENA ran three and a half hours with 50+ people. Rutbot is on [YouTube](https://www.youtube.com/@Rutbot-ai), [Instagram](https://www.instagram.com/rutbot.app), [TikTok](https://www.tiktok.com/@rutbot.ai) and the [blog](https://rutbot.app/en/blog).
 
-<p dir="rtl" align="right">أعمل في السيو منذ 2018 بين القاهرة ودبي وبرشلونة. وأبني <a href="https://rutbot.app">رتبوت</a>، وكيل سيو يكتشف ما يمنع موقعك من الظهور في Google وإجابات الذكاء الاصطناعي، ويكتب الإصلاح، ثم يعيد فحص الصفحة بعد النشر. <a href="https://rutbot.app">افحص موقعك مجاناً</a>.</p>
+<p dir="rtl" align="right">أعمل في السيو منذ 2018 بين القاهرة ودبي وبرشلونة، وأبني <a href="https://rutbot.app">رتبوت</a>: وكيل سيو يكتشف ما يمنع موقعك من الظهور في Google وإجابات الذكاء الاصطناعي، ويكتب الإصلاح، ثم يعيد فحص الصفحة بعد النشر. <a href="https://rutbot.app">افحص موقعك مجاناً</a>.</p>
