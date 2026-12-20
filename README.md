@@ -10,7 +10,7 @@
   <a href="https://www.producthunt.com/products/rutbot"><img src="https://img.shields.io/badge/Product_Hunt-da552f?style=for-the-badge&logo=producthunt&logoColor=white" alt="Rutbot on Product Hunt"></a>
 </p>
 
-I've worked in SEO since 2018 on large, multi-country websites for travel, retail, telecom and media brands, in Arabic and English. Today I'm an SEO Strategist at eDreams ODIGEO in Barcelona, and in the evenings I build [Rutbot](https://rutbot.app/en) (رتبوت), an SEO agent for the age of AI search.
+I've worked in SEO since 2018 on large, multi-country websites for travel, retail, telecom and media brands, in Arabic and English. Today I'm an SEO Strategist at eDreams ODIGEO in Barcelona, and alongside that I build [Rutbot](https://rutbot.app/en) (رتبوت), an SEO agent for the age of AI search.
 
 <img src="assets/journey.svg" width="100%" alt="Career map: Cairo 2018 to 2022, Dubai 2022 to 2026, Barcelona 2026 to now">
 
